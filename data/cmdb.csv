@@ -1,0 +1,10 @@
+asset_id,hostname,ip,mac,os,owner,status,approved_ports
+A-1001,web-prod-01,10.0.1.10,00:1A:2B:3C:4D:01,Ubuntu Linux 22.04,web-team,active,"22,443"
+A-1002,web-prod-02,10.0.1.11,00:1A:2B:3C:4D:02,Ubuntu Linux 22.04,web-team,active,"22,443"
+A-1003,dc-01,10.0.2.20,00:1A:2B:3C:4D:03,Windows Server 2019,identity-team,active,"53,88,135,389,445,636"
+A-1004,file-srv-01,10.0.2.21,00:1A:2B:3C:4D:04,Windows Server 2016,it-ops,active,445
+A-1005,print-srv-01,10.0.6.60,00:1A:2B:3C:4D:05,Windows Server 2012 R2,it-ops,active,"445,631"
+A-1006,wiki-01,10.0.5.50,00:1A:2B:3C:4D:06,Ubuntu Linux 20.04,it-ops,active,"22,8090"
+A-1007,backup-01,10.0.7.70,00:1A:2B:3C:4D:07,Windows Server 2016,it-ops,active,445
+A-1008,file-srv-01,10.0.2.22,00:1A:2B:3C:4D:08,Windows Server 2016,it-ops,active,445
+A-1009,dev-jump-01,10.0.4.40,00:1A:2B:3C:4D:09,Windows Server 2019,dev-team,active,"22,3389"

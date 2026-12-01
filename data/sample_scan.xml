@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic lab scan in Nmap XML format: nmap -sV -O -oX sample_scan.xml 10.0.0.0/16 -->
+<nmaprun scanner="nmap" args="nmap -sV -O -oX sample_scan.xml 10.0.0.0/16" version="7.95">
+  <host><status state="up"/><address addr="10.0.1.10" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:01" addrtype="mac"/>
+    <hostnames><hostname name="web-prod-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="8.9p1"/></port>
+      <port protocol="tcp" portid="443"><state state="open"/><service name="https" product="nginx" version="1.18.0"/></port>
+      <port protocol="tcp" portid="8080"><state state="open"/><service name="http" product="Apache Tomcat" version="9.0.41"/></port>
+    </ports><os><osmatch name="Linux 5.4 - 5.15" accuracy="96"/></os></host>
+  <host><status state="up"/><address addr="10.0.1.11" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:02" addrtype="mac"/>
+    <hostnames><hostname name="web-prod-02.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="8.9p1"/></port>
+      <port protocol="tcp" portid="443"><state state="open"/><service name="https" product="nginx" version="1.18.0"/></port>
+    </ports><os><osmatch name="Linux 5.4 - 5.15" accuracy="96"/></os></host>
+  <host><status state="up"/><address addr="10.0.2.20" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:03" addrtype="mac"/>
+    <hostnames><hostname name="dc-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="53"><state state="open"/><service name="domain" product="Microsoft DNS"/></port>
+      <port protocol="tcp" portid="88"><state state="open"/><service name="kerberos-sec" product="Microsoft Windows Kerberos"/></port>
+      <port protocol="tcp" portid="135"><state state="open"/><service name="msrpc" product="Microsoft Windows RPC"/></port>
+      <port protocol="tcp" portid="389"><state state="open"/><service name="ldap" product="Microsoft Windows Active Directory LDAP"/></port>
+      <port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds"/></port>
+      <port protocol="tcp" portid="636"><state state="open"/><service name="ldapssl"/></port>
+      <port protocol="tcp" portid="3389"><state state="open"/><service name="ms-wbt-server" product="Microsoft Terminal Services"/></port>
+    </ports><os><osmatch name="Microsoft Windows Server 2019" accuracy="98"/></os></host>
+  <host><status state="up"/><address addr="10.0.2.21" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:04" addrtype="mac"/>
+    <hostnames><hostname name="file-srv-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds"/></port>
+      <port protocol="tcp" portid="21"><state state="open"/><service name="ftp" product="Microsoft ftpd"/></port>
+    </ports><os><osmatch name="Microsoft Windows Server 2016" accuracy="97"/></os></host>
+  <host><status state="up"/><address addr="10.0.6.60" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:99" addrtype="mac"/>
+    <hostnames><hostname name="print-srv-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds"/></port>
+    </ports><os><osmatch name="Microsoft Windows Server 2012 R2" accuracy="95"/></os></host>
+  <host><status state="up"/><address addr="10.0.5.50" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:06" addrtype="mac"/>
+    <hostnames><hostname name="kb-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="8.2p1"/></port>
+      <port protocol="tcp" portid="8090"><state state="open"/><service name="http" product="Atlassian Confluence"/></port>
+    </ports><os><osmatch name="Linux 5.4" accuracy="95"/></os></host>
+  <host><status state="up"/><address addr="10.0.4.40" addrtype="ipv4"/><address addr="00:1A:2B:3C:4D:09" addrtype="mac"/>
+    <hostnames><hostname name="dev-jump-01.corp.local" type="PTR"/></hostnames>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH for_Windows" version="8.1"/></port>
+      <port protocol="tcp" portid="3389"><state state="open"/><service name="ms-wbt-server"/></port>
+    </ports><os><osmatch name="Linux 4.15 - 5.8" accuracy="91"/></os></host>
+  <host><status state="up"/><address addr="10.0.9.99" addrtype="ipv4"/><address addr="B8:27:EB:12:34:56" addrtype="mac"/>
+    <ports>
+      <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="7.9p1 Raspbian"/></port>
+      <port protocol="tcp" portid="23"><state state="open"/><service name="telnet" product="Linux telnetd"/></port>
+      <port protocol="tcp" portid="5900"><state state="open"/><service name="vnc" product="RealVNC"/></port>
+    </ports><os><osmatch name="Linux 4.19" accuracy="93"/></os></host>
+  <host><status state="down"/><address addr="10.0.9.100" addrtype="ipv4"/></host>
+</nmaprun>
